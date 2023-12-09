@@ -5,6 +5,8 @@
 * Groups
 * Scripts
 * Templates
+* Input variables
+* YAML [anchors](https://github.com/thomasloven/hass-config/blob/a38914e19151540ca1d5692afe41ad64bd4d010d/packages/coffeemaker.yaml#L4)
 
 ## Choose, if-them, variables 
 
