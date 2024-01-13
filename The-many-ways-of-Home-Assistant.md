@@ -33,3 +33,4 @@ I want to turn on or off lights depending on the button pressed on a remote
 * Python scripts
 * AppDaemon
 * PyScript
+* NodeRED
